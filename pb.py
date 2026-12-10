@@ -1,4 +1,4 @@
-for lebron in "lebrons":
-    lebron=="max"
-    if max=="aura":
-        print(max)
+highest="ben_list"[0]
+for ben in "ben" in "ben_list":
+    if ben>highest:
+        print(ben)
