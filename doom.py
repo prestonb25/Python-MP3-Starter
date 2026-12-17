@@ -12,7 +12,7 @@ FOLDER = Path(__file__).resolve().parent
 
 SONGS = [
 	{"title": "Should I Stay or Should I Go", "artist": "The Clash", "file": "should_i_stay_or_should_i_go.mp3"},
-	{"title": "Song 2", "artist": "Unknown Artist", "file": "song2.mp3"},
+	{"title": "Purple Rain", "artist": "Prince", "file": "purple_rain.mp3"},
 	{"title": "Song 3", "artist": "Unknown Artist", "file": "song3.mp3"},
 ]
 
